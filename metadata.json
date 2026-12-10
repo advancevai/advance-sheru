@@ -1,0 +1,8 @@
+{
+  "name": "Remix WINGO MAX PENAL",
+  "description": "Interactive WinGo 30S and 1M prediction HUD studio with 100-round pattern matrix, trend analytics, and host bridge controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
